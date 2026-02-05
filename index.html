@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futbolchilar Katalogi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <div class="search-container">
+            <div class="logo">Futbolchilar</div>
+            <div class="bulim">
+                <input type="text" id="input" class="search-input" placeholder="Futbolchilarni qidiring:">
+                <select  id="clubTop">
+                    <option value="all">Clublarni tanlang</option>
+                    <option value="Inter Miami">Inter Miami</option>
+                    <option value="Al Nassr">Al Nassr</option>
+                    <option value="Real Madrid">Real Madrid</option>
+                    <option value="Manchester City">Manchester City</option>
+                    <option value="Bayern Munich">Bayern Munich</option>
+                    <option value="Liverpool">Liverpool</option>
+                    <option value="Atletico Madrid">Atletico Madrid</option>
+                    <option value="Barcelona">Barcelona</option>
+                    <option value="Tottenham">Tottenham</option>
+                    <option value="Manchester United">Manchester United</option>
+                </select>
+                <select id="golTop">
+                    <option value="default">Tartiblang:</option>
+                    <option value="kup">Ko'p gol urganlar bo'yicha</option>
+                    <option value="kam">Kam gol urganlar bo'yicha</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid" id="grid">
+
+    </div>
+
+
+
+    <template id="template">
+        <div class="card">
+            <img src="https://via.placeholder.com/250x180?text=Futbolchi'" alt="" class="photo">
+            <div class="info">
+                <div class="ismi">Salom</div>
+                <div class="davlat">salom</div>
+                <div class="club">ana</div>
+                <div class="gollar">Gollar: </div>
+            </div>
+        </div>
+    </template>
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
